@@ -6,7 +6,7 @@ End-to-end PhonePe transaction analysis using Python, SQL, and Power BI.
 An interactive Power BI dashboard project to analyse PhonePe transaction data and understand payment performance, transaction trends, and customer behaviour.
 
 ## 📸 Dashboard Preview
-![PhonePe Dashboard](Screenshots/phonepe%20DB.png)
+![PhonePe Dashboard](phonepe DB.png)
 
 ## 🛠️ Tools Used
 - Power BI
